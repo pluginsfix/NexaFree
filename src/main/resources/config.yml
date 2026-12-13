@@ -1,0 +1,238 @@
+menu:
+  title: "&8НАГРАДЫ"
+  size: 54
+  info-item:
+    enabled: true
+    slot: 4
+    material: PLAYER_HEAD
+    name: "&#FFAA00Бесплатные награды: &f%player%"
+    lore:
+      - ""
+      - "&#FFAA00⏱ &fОтыграно: &#FFAA00%playtime%"
+      - "&#FFAA00★ &fЗабрано наград: &#FFAA00%claimed%&7/&f%total%"
+      - ""
+  close-item:
+    enabled: true
+    slot: 49
+    material: BARRIER
+    name: "&#FF5555Закрыть меню"
+    lore: []
+  filler:
+    enabled: false
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 5
+      - 6
+      - 7
+      - 8
+rewards:
+  reward_1:
+    slot: 10
+    type: PLAYTIME
+    required-minutes: 5
+    vault-money: 5000.0
+    commands: []
+    states:
+      claimed:
+        material: LIME_DYE
+        amount: 1
+        glow: false
+        name: "&#55FF55✔ Награда #1 &7(Получено)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#55FF55Подарок уже забран!"
+      available:
+        material: EXPERIENCE_BOTTLE
+        amount: 1
+        glow: true
+        name: "&#FFAA00★ Награда #1 &a(ДОСТУПНО)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FFAA00Нажмите, чтобы забрать подарок!"
+      locked:
+        material: GRAY_DYE
+        amount: 1
+        glow: false
+        name: "&#FF5555✖ Награда #1 &7(Недоступно)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fОсталось: &#FF5555%remaining_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FF5555Отыграйте больше времени!"
+  reward_2:
+    slot: 11
+    type: PLAYTIME
+    required-minutes: 15
+    vault-money: 15000.0
+    commands: []
+    states:
+      claimed:
+        material: LIME_DYE
+        amount: 2
+        glow: false
+        name: "&#55FF55✔ Награда #2 &7(Получено)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#55FF55Подарок уже забран!"
+      available:
+        material: EXPERIENCE_BOTTLE
+        amount: 2
+        glow: true
+        name: "&#FFAA00★ Награда #2 &a(ДОСТУПНО)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FFAA00Нажмите, чтобы забрать подарок!"
+      locked:
+        material: GRAY_DYE
+        amount: 2
+        glow: false
+        name: "&#FF5555✖ Награда #2 &7(Недоступно)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fОсталось: &#FF5555%remaining_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FF5555Отыграйте больше времени!"
+  reward_3:
+    slot: 12
+    type: PLAYTIME
+    required-minutes: 30
+    vault-money: 30000.0
+    commands: []
+    states:
+      claimed:
+        material: LIME_DYE
+        amount: 3
+        glow: false
+        name: "&#55FF55✔ Награда #3 &7(Получено)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#55FF55Подарок уже забран!"
+      available:
+        material: EXPERIENCE_BOTTLE
+        amount: 3
+        glow: true
+        name: "&#FFAA00★ Награда #3 &a(ДОСТУПНО)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FFAA00Нажмите, чтобы забрать подарок!"
+      locked:
+        material: GRAY_DYE
+        amount: 3
+        glow: false
+        name: "&#FF5555✖ Награда #3 &7(Недоступно)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fОсталось: &#FF5555%remaining_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FF5555Отыграйте больше времени!"
+  reward_4:
+    slot: 13
+    type: PLAYTIME
+    required-minutes: 60
+    vault-money: 50000.0
+    commands: []
+    states:
+      claimed:
+        material: LIME_DYE
+        amount: 4
+        glow: false
+        name: "&#55FF55✔ Награда #4 &7(Получено)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#55FF55Подарок уже забран!"
+      available:
+        material: EXPERIENCE_BOTTLE
+        amount: 4
+        glow: true
+        name: "&#FFAA00★ Награда #4 &a(ДОСТУПНО)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FFAA00Нажмите, чтобы забрать подарок!"
+      locked:
+        material: GRAY_DYE
+        amount: 4
+        glow: false
+        name: "&#FF5555✖ Награда #4 &7(Недоступно)"
+        lore:
+          - ""
+          - "&#FFAA00⏱ &fНужно отыграть: &#FFAA00%required_minutes% мин."
+          - "&#FFAA00★ &fОсталось: &#FF5555%remaining_minutes% мин."
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FF5555Отыграйте больше времени!"
+  reward_link:
+    slot: 47
+    type: CONDITION
+    condition:
+      permission: "nexafree.linked"
+      placeholder: ""
+      equals: ""
+    vault-money: 25000.0
+    commands: []
+    states:
+      claimed:
+        material: LIME_DYE
+        amount: 1
+        glow: false
+        name: "&#55FF55✔ Награда за привязку &7(Получено)"
+        lore:
+          - ""
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#55FF55Подарок уже забран!"
+      available:
+        material: EMERALD
+        amount: 1
+        glow: true
+        name: "&#FFAA00★ Награда за привязку &a(ДОСТУПНО)"
+        lore:
+          - ""
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FFAA00Нажмите, чтобы забрать подарок!"
+      locked:
+        material: EMERALD
+        amount: 1
+        glow: false
+        name: "&#FF5555✖ Награда за привязку &c(НЕ ПРИВЯЗАНО)"
+        lore:
+          - ""
+          - "&#FFAA00★ &fПривяжите аккаунт для получения награды"
+          - "&#FFAA00★ &fНаграда: &#55FF55%money%$"
+          - ""
+          - "&#FF5555Условие не выполнено!"
